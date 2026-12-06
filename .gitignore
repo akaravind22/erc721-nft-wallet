@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Hardhat build artifacts and cache
+artifacts/
+cache/
+
+# Frontend build output
+frontend/dist/
+
+# Environment variables (never commit private keys or API secrets)
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

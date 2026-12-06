@@ -1,0 +1,19 @@
+{
+  "name": "DecodeLabs Digital Art #1",
+  "description": "A unique digital collectible created using the ERC-721 standard.",
+  "image": "ipfs://YOUR_IMAGE_CID",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "DecodeLabs NFT Collection"
+    },
+    {
+      "trait_type": "Category",
+      "value": "Digital Art"
+    },
+    {
+      "trait_type": "Creator",
+      "value": "DecodeLabs"
+    }
+  ]
+}
